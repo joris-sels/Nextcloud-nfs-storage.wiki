@@ -1,11 +1,11 @@
-Welcome to the Nextcloud-nfs-storage wiki!
+# Welcome to my Docker-Nextcloud-NFS-Storage wiki! 👋
 
-#  What do you need? 
+##  What do you need? 
 
 - In my example I am using 2 different VPS's. 1 with a terrabyte of storage ( Block storage VPS ) and one 
-regular front-end VPS. 
+regular front-end VPS. This could also be 2 VM's or just 2 different servers.
 
-- A linux operating system installed ( I use ubuntu server ) 
+- A linux operating system installed ( I use ubuntu server ) on both servers 
 
 - Docker and docker-composed installed.
 
@@ -23,9 +23,9 @@ If you do not know how to do this I will refer you to the following guide:
 If you followed all the steps correctly you should now have a working NFS share that starts up with you storage server and one server that automatically connects to the NFS share when the system is booted. 
 
 
-***
+## Docker installation 🐳
 
-The next step is to install Docker and Docker-compose. 
+🐋 The next step is to install Docker and Docker-compose. 🐋
 
 ` $ sudo apt-get update `
 
@@ -48,7 +48,7 @@ Now check if the installation was succesfull:
 ` docker-compose --version`
 
 
-***
+### Portainer install (opcional)
 Additionally you can install **Portainer**  to easily manage your containers and stacks.                                                           
                                                                                                                                                    
 `$ docker volume create portainer_data`                                                                                                            
@@ -63,7 +63,7 @@ If you now surf on your browser to https://IP-of-your-server:9000  you can find 
 
 ***
 
-Now it is time to start deploying our Nextcloud container.
+Now it is time to start deploying our Nextcloud container. 
 
 ⚠️ **what I do next is personal preference you can name the folder whatever you want** ⚠️
 
@@ -87,7 +87,9 @@ Now at last it is time to run your docker container. You can do this by the foll
 
 $ sudo docker-compose up -d
 
-Now you should be able to look on Nextcloud and see your external storage as below. 
+🎉 **Congrats!!!  Now you should be able to look on Nextcloud and see your external storage as below. **🎉
+
+
 ![image](https://user-images.githubusercontent.com/71763165/156063015-03ebef3b-1159-4b4b-9873-3c07b8c4857b.png)
 
 
